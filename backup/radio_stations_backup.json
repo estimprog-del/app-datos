@@ -1,0 +1,1815 @@
+{
+  "meta": {
+    "source": "Radio Browser API (de1.api.radio-browser.info)",
+    "generated_at_utc": "2026-12-06T11:05:56Z",
+    "note": "Backup para RadioPod. Campos minimos usados por la app: stationuuid,name,url_resolved,favicon.",
+    "endpoints": [
+      "https://de1.api.radio-browser.info/json/stations/topclick?limit=100&hidebroken=true",
+      "https://de1.api.radio-browser.info/json/stations/lastchange?limit=100"
+    ]
+  },
+  "topclick": [
+    {
+      "stationuuid": "d1a54d2e-623e-4970-ab11-35f7b56c5ec3",
+      "name": "Classic Vinyl HD",
+      "url_resolved": "https://icecast.walmradio.com:8443/classic",
+      "favicon": "https://icecast.walmradio.com:8443/classic.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,orchestral,otr,relaxation,strings,swing,unwind,walm"
+    },
+    {
+      "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
+      "name": "Christmas FM Non-stop!",
+      "url_resolved": "https://xmas-node1.zip.wf/live.aac",
+      "favicon": "https://zip.wf/chfm.jpg",
+      "country": "Finland",
+      "countrycode": "FI",
+      "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs"
+    },
+    {
+      "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
+      "name": "Radio Armisa",
+      "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
+      "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
+      "country": "Italy",
+      "countrycode": "IT",
+      "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione"
+    },
+    {
+      "stationuuid": "d28420a4-eccf-47a2-ace1-088c7e7cb7e0",
+      "name": "101 SMOOTH JAZZ",
+      "url_resolved": "http://jking.cdnstream1.com/b22139_128mp3",
+      "favicon": "http://101smoothjazz.com/favicon.ico",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "easy listening,jazz,smooth jazz"
+    },
+    {
+      "stationuuid": "bceb7e71-3564-4cf6-aec6-3ba8adbe7e8a",
+      "name": "REGGAE CHILL CAFE",
+      "url_resolved": "https://maggie.torontocast.com:2020/stream/reggaechillcafe",
+      "favicon": "",
+      "country": "Canada",
+      "countrycode": "CA",
+      "tags": "reggea"
+    },
+    {
+      "stationuuid": "bd561f63-26fa-4bd1-b986-aa5025d7870b",
+      "name": "Christmas Hits Radio NL",
+      "url_resolved": "https://stream06.dotpoint.nl:8006/stream",
+      "favicon": "",
+      "country": "The Netherlands",
+      "countrycode": "NL",
+      "tags": "season,seasonal,xmas,xmas rock"
+    },
+    {
+      "stationuuid": "9617a958-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Paradise Main Mix (EU) 320k AAC",
+      "url_resolved": "http://stream-uk1.radioparadise.com/aac-320",
+      "favicon": "https://radioparadise.com/apple-touch-icon.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "california,eclectic,free,internet,non-commercial,paradise,radio"
+    },
+    {
+      "stationuuid": "042d3140-227c-4fac-9387-4903b692d5f2",
+      "name": "RTL",
+      "url_resolved": "https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8",
+      "favicon": "https://duckduckgo.com/i/035a5e15d396c67a.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "généraliste"
+    },
+    {
+      "stationuuid": "78012206-1aa1-11e9-a80b-52543be04c81",
+      "name": "MANGORADIO",
+      "url_resolved": "https://mangoradio.stream.laut.fm/mangoradio",
+      "favicon": "https://mangoradio.de/wp-content/uploads/cropped-Logo-192x192.webp",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "music,variety"
+    },
+    {
+      "stationuuid": "31074f8a-e6f4-11e9-a96c-52543be04c81",
+      "name": "France Info",
+      "url_resolved": "http://icecast.radiofrance.fr/franceinfo-hifi.aac",
+      "favicon": "https://www.francetvinfo.fr/assets/common/images/pwa/ios/120-0cfbd6d4.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "aac,information,public radio,radio france"
+    },
+    {
+      "stationuuid": "b6fa9d93-97bf-48b0-8624-e8f84b817823",
+      "name": "Anon.FM",
+      "url_resolved": "https://icecast.anon.fm/radio",
+      "favicon": "https://icecast.anon.fm/favicon.png",
+      "country": "The Russian Federation",
+      "countrycode": "RU",
+      "tags": "anime,dnb,downtempo,experimental,jazz,psychedelic,rock,trance"
+    },
+    {
+      "stationuuid": "51775b57-e11a-40ef-8894-38b07d80bb73",
+      "name": "Europe 1",
+      "url_resolved": "https://europe1.lmn.fm/europe1.mp3",
+      "favicon": "https://db.radioline.fr/pictures/radio_fa64fea9b6ccd92e058ced3fa41f58f5/logo200.jpg",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "génaraliste"
+    },
+    {
+      "stationuuid": "240d28b9-7858-48d2-a816-9cf8e1875fe8",
+      "name": "SWR3",
+      "url_resolved": "https://liveradio.swr.de/sw282p3/swr3/play.mp3",
+      "favicon": "https://swr3.de/assets/swr3/icons/apple-touch-icon.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "news,pop,rock"
+    },
+    {
+      "stationuuid": "c4077677-dc2f-11e9-a8ba-52543be04c81",
+      "name": "Heart 80s",
+      "url_resolved": "https://media-ssl.musicradio.com/Heart80sMP3",
+      "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "80s,national,pop,public radio,variety"
+    },
+    {
+      "stationuuid": "e928bf7b-7de2-4447-87ec-369d1be1b9f5",
+      "name": "Bollywood Gaane Purane",
+      "url_resolved": "https://stream.zeno.fm/6n6ewddtad0uv",
+      "favicon": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/ppqbgfej6skx.jpeg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
+      "name": "Rai Radio 1",
+      "url_resolved": "http://icestreaming.rai.it/1.mp3",
+      "favicon": "https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg",
+      "country": "Italy",
+      "countrycode": "IT",
+      "tags": "news,public radio,rai"
+    },
+    {
+      "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
+      "name": "Power POP",
+      "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
+      "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "00s,70s,80s,90s,pop,rock"
+    },
+    {
+      "stationuuid": "d39ab442-6c34-4097-afd0-e298ac21e50c",
+      "name": "Nostalgie HQ",
+      "url_resolved": "https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=",
+      "favicon": "https://img.nrj.fr/J6jlakQsQ2siRzCzCI_2IDCQj1E=/80x80/https%3A%2F%2Fplayers.nrjaudio.fm%2Flive-metadata%2Fplayer%2Fimg%2Fplayer-files%2Fnosta%2Flogos%2F640x640%2FP_Nostalgie_Premium_Logo_2023.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
+      "name": "80s80s Radio",
+      "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o0sp43n%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1796195386",
+      "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "80s,new wave,pop,rock"
+    },
+    {
+      "stationuuid": "7dd71b85-139b-4362-81b1-4206133a517c",
+      "name": "Hindi Gold Radio",
+      "url_resolved": "https://azuracast.vibesounds.in:8010/radio.mp3",
+      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/07/hindi-gold-radio.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "962cc6df-0601-11e8-ae97-52543be04c81",
+      "name": "Dance Wave! | MP3",
+      "url_resolved": "https://dancewave.online/dance.mp3",
+      "favicon": "https://dancewave.online/dw_logo.png",
+      "country": "",
+      "countrycode": "",
+      "tags": "club dance electronic house trance"
+    },
+    {
+      "stationuuid": "64bb1467-2585-4454-a96f-34cfbc864d41",
+      "name": "WALM 2 HD",
+      "url_resolved": "https://icecast.walmradio.com:8443/walm2",
+      "favicon": "https://icecast.walmradio.com:8443/walm.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian"
+    },
+    {
+      "stationuuid": "1c3e8be2-5b14-4933-bad3-87cbc227cba4",
+      "name": "Deutschlandfunk | DLF | MP3 128k",
+      "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web",
+      "favicon": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "culture,news,public service,information"
+    },
+    {
+      "stationuuid": "510aeeac-e7a0-41c2-aea2-e572e811ffe7",
+      "name": "Fox News Radio",
+      "url_resolved": "https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web",
+      "favicon": "https://static.foxnews.com/radio.foxnews.com/content/uploads/2017/10/default_logo-150x150.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "news"
+    },
+    {
+      "stationuuid": "12e68964-5928-4623-b82e-4bf9a4963780",
+      "name": "RMC Info Talk Sport ",
+      "url_resolved": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
+      "favicon": "https://rmc.bfmtv.com/android-icon-192x192.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "sports news"
+    },
+    {
+      "stationuuid": "1ca0c477-cdb5-4e7e-a6b2-db854e6b311d",
+      "name": "DamarTurk FM",
+      "url_resolved": "https://live.radyositesihazir.com:10997/stream?type=http&nocache=99881",
+      "favicon": "https://www.damarturkfm.com/favicon.ico",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
+      "name": "Your Classical - Relax",
+      "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
+      "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "classical,relax"
+    },
+    {
+      "stationuuid": "3bf95cf7-69fd-4ae6-b30a-d833ab3ae77c",
+      "name": "BIG 92.7 FM",
+      "url_resolved": "https://stream.zeno.fm/dbstwo3dvhhtv",
+      "favicon": "https://bigfmindia.com/wp-content/themes/big-fm/assets/images/favicon.png",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "598c4d0e-6b06-43fb-bff4-717c591213a9",
+      "name": "BBC World Service",
+      "url_resolved": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+      "favicon": "https://rmp.files.bbci.co.uk/rmp-shared-assets/1.4.0/img/network-logos/national/bbc_world_service_colour.svg",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "bbc"
+    },
+    {
+      "stationuuid": "960cf833-0601-11e8-ae97-52543be04c81",
+      "name": "SomaFM Groove Salad (128k MP3)",
+      "url_resolved": "https://ice4.somafm.com/groovesalad-128-mp3",
+      "favicon": "https://somafm.com/img3/groovesalad-400.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "ambient,chillout,downtempo,groove,lounge,sleep"
+    },
+    {
+      "stationuuid": "960c37c6-0601-11e8-ae97-52543be04c81",
+      "name": "Cadena 100",
+      "url_resolved": "http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3",
+      "favicon": "https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png",
+      "country": "Spain",
+      "countrycode": "ES",
+      "tags": "music"
+    },
+    {
+      "stationuuid": "5b7687b7-7bef-40ac-b854-81a89c011610",
+      "name": "Diverse FM",
+      "url_resolved": "https://carol.epichosts.co.uk:8570/;",
+      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/diverse-fm-hindi.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "71ab8906-a508-4f98-a498-8840b41b79d5",
+      "name": "France Inter",
+      "url_resolved": "http://direct.franceinter.fr/live/franceinter-midfi.mp3",
+      "favicon": "https://www.radiofrance.fr/dist/favicons/logo-120.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "debate,music,news"
+    },
+    {
+      "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
+      "name": "إذاعة القرآن الكريم من القاهرة",
+      "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDeG4UfceNKx39_KEr8RQhM3QX5kSdpK6zQ&usqp=CAU",
+      "country": "Egypt",
+      "countrycode": "EG",
+      "tags": "اسلامي,دين"
+    },
+    {
+      "stationuuid": "0e54935f-bdef-4c90-9e76-0be87465a8f2",
+      "name": "MY RADIO DJ",
+      "url_resolved": "http://stream.zeno.fm/84h97t3ewg0uv",
+      "favicon": "http://zeno.fm/favicon.ico",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "02b19b6c-e106-47ac-9628-39c5c5b591ac",
+      "name": "KRAL FM",
+      "url_resolved": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+      "favicon": "https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "24711f7f-8ff5-4141-8e0f-ab17f3da1b89",
+      "name": "怀集音乐之声",
+      "url_resolved": "https://lhttp.qingting.fm/live/4804/64k.mp3",
+      "favicon": "http://www.hj0758.cn/favicon.ico",
+      "country": "China",
+      "countrycode": "CN",
+      "tags": "music"
+    },
+    {
+      "stationuuid": "36eba167-5c51-4421-98f0-d2cda24be928",
+      "name": "Nrj Hits",
+      "url_resolved": "https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits",
+      "favicon": "https://img.nrj.fr/8loJFyDgG_Gm_fgnk1fhkYIewhI=/medias%2F2021%2F06%2Flogo-nrj_60db2627d4729.svg",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "hits"
+    },
+    {
+      "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
+      "name": "Virgin Radio Türkiye",
+      "url_resolved": "http://28933.live.streamtheworld.com:3690/VIRGIN_RADIO_SC",
+      "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "pop rock"
+    },
+    {
+      "stationuuid": "33128b7d-e1b9-46e3-be4d-8515b186a9a2",
+      "name": "90lar turkey",
+      "url_resolved": "http://37.247.98.8/stream/166/",
+      "favicon": "https://onlineradio.com.tr/images/50_radio.png",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "hits 90's,turkish pop"
+    },
+    {
+      "stationuuid": "7afae7e3-8d06-42f5-b59e-a52d6e09e60e",
+      "name": " # RdMix Classic Rock 70s 80s 90s",
+      "url_resolved": "https://cast1.torontocast.com:4610/stream",
+      "favicon": "https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg",
+      "country": "Canada",
+      "countrycode": "CA",
+      "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock"
+    },
+    {
+      "stationuuid": "835070cd-bf45-4e48-88a4-e9f9a0d7dd9e",
+      "name": "CNR-1 中国之声",
+      "url_resolved": "https://lhttp.qtfm.cn/live/15318317/64k.mp3",
+      "favicon": "",
+      "country": "China",
+      "countrycode": "CN",
+      "tags": "news"
+    },
+    {
+      "stationuuid": "7ba4c184-fc2b-11e9-bbf2-52543be04c81",
+      "name": "NPR 24 Hour Program Stream",
+      "url_resolved": "http://npr-ice.streamguys1.com/live.mp3",
+      "favicon": "https://static-assets.npr.org/static/images/favicon/favicon-96x96.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "news,news talk,political talk,politics,public radio,talk"
+    },
+    {
+      "stationuuid": "273c4a22-5a4a-11e8-b0ce-52543be04c81",
+      "name": "Fnf.Fm Hindi",
+      "url_resolved": "http://192.99.8.192:5032/;stream",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood"
+    },
+    {
+      "stationuuid": "0de82079-04e7-407b-b616-e0726eba5244",
+      "name": "Bayern 3",
+      "url_resolved": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid",
+      "favicon": "https://api.ardmediathek.de/image-service/images/urn:ard:image:52fd25fc45de7c6a?w=512",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "pop"
+    },
+    {
+      "stationuuid": "c6a3534f-d974-4990-a53b-609614066163",
+      "name": "kishorekumarradio",
+      "url_resolved": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+      "favicon": "https://radiosindia.com/images/kishorekumarradio.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+      "name": ".977 Country",
+      "url_resolved": "http://15113.live.streamtheworld.com/977_COUNTRY_SC",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "country"
+    },
+    {
+      "stationuuid": "2a372113-4b74-41aa-a1e8-3dcb5d66de61",
+      "name": "JOY TÜRK TURKEY",
+      "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/",
+      "favicon": "",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "4ad5bdc7-01e5-47c9-a1f9-751671b4707e",
+      "name": " CAPITAL - The UK's No.1 Hit Music Station",
+      "url_resolved": "https://media-ssl.musicradio.com/CapitalUK",
+      "favicon": "https://cdn-profiles.tunein.com/s241396/images/logod.jpg",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "capital,capital fm,contemporary hits radio,dab+,england,entertainment,europe,global radio,london,moi merino,music,pop music,radio,top hits"
+    },
+    {
+      "stationuuid": "b2cbd1fd-275d-432a-8b20-37dcb3572315",
+      "name": "1LIVE",
+      "url_resolved": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3",
+      "favicon": "https://www1.wdr.de/radio/1live/resources/img/favicon/apple-touch-icon.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "ard,pop,public radio,rock,wdr"
+    },
+    {
+      "stationuuid": "9f5d0645-ae1e-4e9f-9b2f-91fa63d5b1fa",
+      "name": "talkSPORT",
+      "url_resolved": "https://radio.talksport.com/stream",
+      "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAcdmwRcs4FcWk_OQqxq4EyZH5YA7ixM2dvQ&usqp=CAU",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "news"
+    },
+    {
+      "stationuuid": "63688c44-e90b-11e8-a471-52543be04c81",
+      "name": "РАДИО ВАНЯ",
+      "url_resolved": "https://icecast-radiovanya.cdnvideo.ru/radiovanya",
+      "favicon": "",
+      "country": "The Russian Federation",
+      "countrycode": "RU",
+      "tags": "pop"
+    },
+    {
+      "stationuuid": "5bc44bcd-7481-40e1-b503-bb92b936f4cf",
+      "name": "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS ",
+      "url_resolved": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts",
+      "favicon": "https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "#90s,#charts,2000s,2010s,bass house,beachclub,charts,chillout,club,club dance electronic house trance,clubbing,dance music,dance top40,dancehall,deejay,deep house,deep techno,dj,dj mixes,dj remix,dj sets,edm,edm radioshows,electro house,electro techno,electronic dance music,funky house,hotel,house,house techno,house/soulful/deep house,houseparty,hypertechno,latin music,live dj,live music,liveset,lounge,mainstream,mainstream music,mainstream urban,mashup,minimal techno,música urbana,partymix,pop,progressive house,radio,radioshow,reggaeton,remix,remixed,rnb,singlecharts,soulful,soulful house,sundowner,techno,technology,top 40 hits,top charts,top hits,top100,urban"
+    },
+    {
+      "stationuuid": "159e4625-43d8-4cda-b98c-819edfad8667",
+      "name": "Süper FM",
+      "url_resolved": "http://29341.live.streamtheworld.com:3690/SUPER_FMAAC_SC",
+      "favicon": "",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "pop"
+    },
+    {
+      "stationuuid": "9f756e2d-8e9b-45f5-8fc1-61573e23036b",
+      "name": "FUN Radio",
+      "url_resolved": "http://icecast.funradio.fr/fun-1-44-128",
+      "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Logo_Fun_Radio_%282021%29.svg/langfr-1280px-Logo_Fun_Radio_%282021%29.svg.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "dance,electro,latino"
+    },
+    {
+      "stationuuid": "8d500dcb-6352-4009-aae2-5a095021ff2a",
+      "name": "Nostalgic Bollywood 90s",
+      "url_resolved": "https://www.desizoneradio.com/relay3",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "90s,bollywood,hindi,india,music"
+    },
+    {
+      "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
+      "name": "Ambient Sleeping Pill",
+      "url_resolved": "http://radio.stereoscenic.com/asp-h",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "ambient,meditation,sleep"
+    },
+    {
+      "stationuuid": "961b7325-0601-11e8-ae97-52543be04c81",
+      "name": ".977 80s",
+      "url_resolved": "http://29318.live.streamtheworld.com/977_80_SC",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s"
+    },
+    {
+      "stationuuid": "37acc36e-e070-4225-9d9f-d3c3610470fd",
+      "name": "Iran International (HTTPS stream)",
+      "url_resolved": "https://stream.radiojar.com/iintl_c",
+      "favicon": "https://www.iranintl.com/favicon.ico",
+      "country": "Islamic Republic Of Iran",
+      "countrycode": "IR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "19621204-3051-48ea-ba58-1de4e02d034f",
+      "name": "BBC Radio 4",
+      "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8",
+      "favicon": "https://sounds.files.bbci.co.uk/3.7.0/networks/bbc_radio_four/colour_default.svg",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "comedy,drama,news,talk"
+    },
+    {
+      "stationuuid": "360028f5-46ba-11ea-a860-52543be04c81",
+      "name": "Türkülerle Türkiye",
+      "url_resolved": "http://37.247.98.8/stream/22/;",
+      "favicon": "",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "türkü"
+    },
+    {
+      "stationuuid": "0db90d9a-4ecc-450c-b8fa-695405b24587",
+      "name": "Bollywood 2010's",
+      "url_resolved": "https://drive.uber.radio/uber/bollywood2010s/icecast.audio",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood,hindi"
+    },
+    {
+      "stationuuid": "986c5985-41d7-11ea-a95e-52543be04c81",
+      "name": "Radio 24 il sole 24 ore",
+      "url_resolved": "http://shoutcast2.radio24.it:8000/;",
+      "favicon": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png",
+      "country": "Italy",
+      "countrycode": "IT",
+      "tags": "news talk"
+    },
+    {
+      "stationuuid": "9637a1b2-0601-11e8-ae97-52543be04c81",
+      "name": "90s90s Hits",
+      "url_resolved": "http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/",
+      "favicon": "",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "90s,hits,pop"
+    },
+    {
+      "stationuuid": "960d9241-0601-11e8-ae97-52543be04c81",
+      "name": "RMF FM",
+      "url_resolved": "http://195.150.20.9/RMFFM48",
+      "favicon": "http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3",
+      "country": "Poland",
+      "countrycode": "PL",
+      "tags": "pop"
+    },
+    {
+      "stationuuid": "e723f7f8-0db1-4bc5-a64c-64d8377f9f9a",
+      "name": "ORF Hitradio Ö3 | HQ",
+      "url_resolved": "https://orf-live.ors-shoutcast.at/oe3-q2a",
+      "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/common/images/apple-icons/oe3.png",
+      "country": "Austria",
+      "countrycode": "AT",
+      "tags": "orf,pop"
+    },
+    {
+      "stationuuid": "26e53a33-36a6-44de-a5e2-aa9083797e35",
+      "name": "RFM",
+      "url_resolved": "http://stream.rfm.fr/rfm.mp3",
+      "favicon": "http://cdn-rfm.lanmedia.fr/apple-touch-icon-120x120.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "cf14e191-7c3d-42c6-bad4-96f87cc10d4f",
+      "name": "Filmy Mirchi",
+      "url_resolved": "https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg",
+      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/05/filmy-mirchi-hindi.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "961f1bea-0601-11e8-ae97-52543be04c81",
+      "name": "Sky Radio Christmas",
+      "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
+      "favicon": "http://www.skyradio.nl/favicon.ico",
+      "country": "The Netherlands",
+      "countrycode": "NL",
+      "tags": "christmas music"
+    },
+    {
+      "stationuuid": "60ceaabd-4efd-4f47-b961-0dab6f475731",
+      "name": "EuroDance 90 radio",
+      "url_resolved": "https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323",
+      "favicon": "https://eurodance90.fr/favicon.ico",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "dancefloor,electronic dance music,eurodance,pop dance,pop music"
+    },
+    {
+      "stationuuid": "984551df-e095-4ace-aa81-d86580f12749",
+      "name": "CCTV-13 新闻（伴音）",
+      "url_resolved": "https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8",
+      "favicon": "",
+      "country": "China",
+      "countrycode": "CN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "8a76a0d5-8d10-400a-b6eb-a7725646d314",
+      "name": "MY CLUB REMIX",
+      "url_resolved": "http://stream.zeno.fm/u7eee0hyzp8uv",
+      "favicon": "http://zeno.fm/favicon.ico",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood,club,dj remix,hindi bollywood,hindi songs"
+    },
+    {
+      "stationuuid": "216ee092-939d-43b6-8562-c646f73ad89f",
+      "name": "Radio Italia Solo Musica Italiana",
+      "url_resolved": "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8",
+      "favicon": "https://www.radioitalia.it/images/logo-radioitalia.png",
+      "country": "Italy",
+      "countrycode": "IT",
+      "tags": "italian pop"
+    },
+    {
+      "stationuuid": "d377fdb9-9136-47de-a1f4-6b02a1bc7f72",
+      "name": "Radio 357",
+      "url_resolved": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0",
+      "favicon": "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png",
+      "country": "Poland",
+      "countrycode": "PL",
+      "tags": "adult contemporary"
+    },
+    {
+      "stationuuid": "6a1440b2-e6f0-11e9-a96c-52543be04c81",
+      "name": "France Culture",
+      "url_resolved": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
+      "favicon": "https://www.radiofrance.fr/external/favicons/franceculture/favicon.png",
+      "country": "France",
+      "countrycode": "FR",
+      "tags": "aac,culture,public radio,radio france"
+    },
+    {
+      "stationuuid": "8e9b5ba4-dcc1-4dad-8ddf-e7cc04c33a00",
+      "name": "Rádio Jovem Pan 100.9 FM",
+      "url_resolved": "https://stream.zeno.fm/c45wbq2us3buv",
+      "favicon": "https://img.radios.com.br/radio/lg/radio8829_1708517690.png",
+      "country": "Brazil",
+      "countrycode": "BR",
+      "tags": "entertainment,journalism,music,sport"
+    },
+    {
+      "stationuuid": "960553a5-0601-11e8-ae97-52543be04c81",
+      "name": "Radio Eins",
+      "url_resolved": "http://d121.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MtsMU6szdDC8P58HZTNqmIe98j&token=Ux8wHpnlDv7zuFPneTUoQKwmJAEo07k0avt45bDvwxw&tvf=y05tP-Jk7RhkMTIxLnJuZGZuay5jb20",
+      "favicon": "http://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "adult contemporary,alternative,ard,information,pop,public radio,rbb,rock,talk"
+    },
+    {
+      "stationuuid": "9614bbb6-0601-11e8-ae97-52543be04c81",
+      "name": "LBC Radio",
+      "url_resolved": "http://media-sov.musicradio.com/LBC973MP3Low",
+      "favicon": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "political talk"
+    },
+    {
+      "stationuuid": "8c01f241-6fe8-42b1-afd3-d6abf90ec78e",
+      "name": "Ankara Havalari",
+      "url_resolved": "http://37.247.98.8/stream/30/;",
+      "favicon": "",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "folk"
+    },
+    {
+      "stationuuid": "94de57d1-542a-46b8-8e18-d97517d93f99",
+      "name": "清晨音乐台",
+      "url_resolved": "https://lhttp.qingting.fm/live/4915/64k.mp3",
+      "favicon": "https://pic.qtfm.cn/2022/0211/20220211102019.jpeg",
+      "country": "China",
+      "countrycode": "CN",
+      "tags": "music,pop"
+    },
+    {
+      "stationuuid": "a96f83d1-d225-4eda-91cd-1a99dc230032",
+      "name": "Alem Fm",
+      "url_resolved": "https://turkmedya.radyotvonline.net/alemfmaac",
+      "favicon": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "classical"
+    },
+    {
+      "stationuuid": "960c7c81-0601-11e8-ae97-52543be04c81",
+      "name": "SomaFM Secret Agent (128k MP3)",
+      "url_resolved": "https://ice4.somafm.com/secretagent-128-mp3",
+      "favicon": "https://somafm.com/img3/secretagent-400.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "ambient,downtempo,jazz,lounge,samba,sixties"
+    },
+    {
+      "stationuuid": "6de7e6da-5c4f-4264-ab2d-bbc731219f7d",
+      "name": "Hits Of Bollywood",
+      "url_resolved": "http://stream.zeno.fm/8ty8szwpwfeuv",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood,desi,hindi,india"
+    },
+    {
+      "stationuuid": "961787d1-0601-11e8-ae97-52543be04c81",
+      "name": "Frisky",
+      "url_resolved": "http://stream2.friskyradio.com/frisky_mp3_hi",
+      "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "electronic,frisky,new york city,progressive"
+    },
+    {
+      "stationuuid": "ab0cc7f6-df03-4923-ac83-f4a7d8c55916",
+      "name": "国际新闻",
+      "url_resolved": "https://lhttp.qtfm.cn/live/20500172/64k.mp3",
+      "favicon": "https://pic.qtfm.cn/sso/48/1678171152584_a6BwhQSVz.png",
+      "country": "China",
+      "countrycode": "CN",
+      "tags": "information,news"
+    },
+    {
+      "stationuuid": "de39fc19-0636-4d05-acbb-2aba2c0d1f7a",
+      "name": "LOS40 Classic",
+      "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3",
+      "favicon": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
+      "country": "Spain",
+      "countrycode": "ES",
+      "tags": "pop rock"
+    },
+    {
+      "stationuuid": "1c6dcd6f-88c6-4fd4-8191-078435168e85",
+      "name": "BBC Radio 6 Music",
+      "url_resolved": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
+      "favicon": "https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world"
+    },
+    {
+      "stationuuid": "033fe547-b71c-4ea0-8274-e6522444629c",
+      "name": "Русское Радио",
+      "url_resolved": "https://rusradio.hostingradio.ru/rusradio96.aacp",
+      "favicon": "https://cdn.onlineradiobox.com/img/l/8/248.v10.png",
+      "country": "The Russian Federation",
+      "countrycode": "RU",
+      "tags": "pop music"
+    },
+    {
+      "stationuuid": "97f4ca7a-7571-4aeb-b325-d98166a76153",
+      "name": "Kumar Sanu Radio",
+      "url_resolved": "https://stream-164.zeno.fm/shxt7qxapy8uv",
+      "favicon": "https://vividhbharati.in/uploads/kumar-sanu-songs.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "hindi bollywood"
+    },
+    {
+      "stationuuid": "af6f51b1-0ca9-11ea-a87e-52543be04c81",
+      "name": "Intense Radio - We love Dance 256K",
+      "url_resolved": "https://secure.live-streams.nl/main",
+      "favicon": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
+      "country": "The Netherlands",
+      "countrycode": "NL",
+      "tags": "clubhouse,dance,electronic,house,melodic,techno,trance"
+    },
+    {
+      "stationuuid": "85c799b3-d91f-4f60-b91a-723e4a04acf5",
+      "name": "90s90s HipHop & Rap",
+      "url_resolved": "http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/",
+      "favicon": "http://aggregatorservice.loverad.io/wp-content/uploads/2018/10/90s90s_hiphoprap_600x600.png",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "hiphop,rap"
+    },
+    {
+      "stationuuid": "6560f39b-7a31-4f77-abf1-8cb9528c51c0",
+      "name": "Radio Retro Bollywood 90s",
+      "url_resolved": "https://stream-143.zeno.fm/fdgs82xkzhhvv",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood,hindi bollywood"
+    },
+    {
+      "stationuuid": "0012c08a-31e7-48c6-87a9-7f64736e0a38",
+      "name": "Metro FM",
+      "url_resolved": "http://28033.live.streamtheworld.com:3690/METRO_FMAAC_SC",
+      "favicon": "https://metrofm.com.tr/favicon.ico",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": ""
+    },
+    {
+      "stationuuid": "6124c9b3-024c-4650-9c68-a5de9a7d89eb",
+      "name": "Hits Of Lata Mangeshkar",
+      "url_resolved": "http://stream.zeno.fm/g95zm67prfhvv",
+      "favicon": "",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "bollywood,desi,hindi,indian"
+    },
+    {
+      "stationuuid": "b17fe09a-96b0-46ef-9e2e-5c56faa9d0aa",
+      "name": "Radio Hungama Bollywood Dil Se",
+      "url_resolved": "https://stream.zeno.fm/143d7gty24zuv",
+      "favicon": "https://onlineradiohub.com/wp-content/uploads/2023/02/bollywood-dilse.jpg",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "225e51f4-d04a-48a6-9c84-c1b103e8eea1",
+      "name": "Classical Christmas FM",
+      "url_resolved": "https://christmasfm.cdnstream1.com/2550_128.mp3?aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1605423292",
+      "favicon": "https://christmasfm.com/wp-content/uploads/cropped-cfm-hat-512x512-1-180x180.png",
+      "country": "",
+      "countrycode": "",
+      "tags": "christmas music"
+    },
+    {
+      "stationuuid": "52bb00fe-dc31-11e9-a8ba-52543be04c81",
+      "name": "Heart 90s",
+      "url_resolved": "https://media-ssl.musicradio.com/Heart90sMP3",
+      "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": "90s,national,pop,public radio,variety"
+    },
+    {
+      "stationuuid": "0b2c57db-885d-46d8-bbee-0651449759f1",
+      "name": "MSNBC",
+      "url_resolved": "https://tunein.cdnstream1.com/3511_96.mp3",
+      "favicon": "https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "news"
+    },
+    {
+      "stationuuid": "2e53ff8e-1d21-4e04-b0e9-f68257c4e7e9",
+      "name": "Only Hits K-Pop",
+      "url_resolved": "https://kpop.onlyhit.us/play",
+      "favicon": "https://cdn.onlyhitsradio.net/logo/kpop.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "k-pop,korean,korean pop,kpop"
+    },
+    {
+      "stationuuid": "dc7e3511-79b2-41f5-8b1f-a6e8098fcda4",
+      "name": "ROCK FM Classic Rock",
+      "url_resolved": "https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?",
+      "favicon": "http://www.my-radios.com/favicon.ico",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "hard rock,metal,rock"
+    }
+  ],
+  "lastchange": [
+    {
+      "stationuuid": "acbfb6e0-67be-4e0c-937b-781329539b47",
+      "name": "La Chiquinquireña",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Bolivarian Republic Of Venezuela",
+      "countrycode": "VE",
+      "tags": "gaitas"
+    },
+    {
+      "stationuuid": "594c8ee7-47f2-46e3-8287-2b9bc82087ae",
+      "name": "Juboks Radio",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Slovenia",
+      "countrycode": "SI",
+      "tags": "yugo"
+    },
+    {
+      "stationuuid": "05b70af2-8de9-4d16-aacb-c5952aad0ea5",
+      "name": "Energy Christmas Hits",
+      "url_resolved": "https://frontend.streamonkey.net/energy-christmashits?aggregator=surfmusik",
+      "favicon": "https://www.energy.de/themes/nrj_energy/assets/images/logo/ENERGY_Logo_OnDark.svg",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": ""
+    },
+    {
+      "stationuuid": "c43a9e2c-8a16-4892-91b8-10fa2ee329bc",
+      "name": "JOKE FM",
+      "url_resolved": "https://stream.bigfm.de/jokefm/mp3-128/jokefm",
+      "favicon": "https://www.jokefm.de/wp-content/uploads/2022/01/JOKE_FM_Logo_600x600.png",
+      "country": "Luxembourg",
+      "countrycode": "LU",
+      "tags": "comedy"
+    },
+    {
+      "stationuuid": "d1e35f2e-13de-48e4-a6fa-b7d6d5bf6a4e",
+      "name": "SAN Radio",
+      "url_resolved": "https://radio.sannetwork.net/listen/sanradio/radio.mp3",
+      "favicon": "",
+      "country": "Türkiye",
+      "countrycode": "TR",
+      "tags": "music"
+    },
+    {
+      "stationuuid": "7d890611-7ce1-42a8-b94f-c00105e2a2d4",
+      "name": "News Radio Hindi (न्यूज़ रेडियो हिंदी)",
+      "url_resolved": "https://a1.asurahosting.com/listen/news_radio_hindi/radio.mp3",
+      "favicon": "https://newsradio.live/assets/app-icon-512.png",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": "hindi news,news,talk"
+    },
+    {
+      "stationuuid": "784407b2-9662-4532-b293-c85fb7ec8320",
+      "name": "AceRadio - The Hair Band Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5119_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,glam metal,hair metal"
+    },
+    {
+      "stationuuid": "2cf25473-3923-4b41-b90b-fcb50f99439d",
+      "name": "Best Net Radio - 2K & Today's Country",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5140_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "2000s,country"
+    },
+    {
+      "stationuuid": "dac2f526-45b6-49c8-ad34-4b6e50924573",
+      "name": "Big R Radio - 108.1 JAMZ",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5178_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "hip hop,rnb"
+    },
+    {
+      "stationuuid": "0734c70b-3879-4059-8829-ef0491b80889",
+      "name": "Big R Radio - 1Faith Hits",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5180_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christian,christian contemporary"
+    },
+    {
+      "stationuuid": "b35556fa-f422-4a47-aabe-97d271655d65",
+      "name": "Big R Radio - Latin Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5230_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,rock en espanol"
+    },
+    {
+      "stationuuid": "dc1130e0-ca7e-4e40-bd7c-70e91d61a552",
+      "name": "AceRadio - The Soft Hits Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5124_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "easy listening,soft adult contemporary"
+    },
+    {
+      "stationuuid": "b7530e8a-ea8f-4bbf-80ce-9f643b843f80",
+      "name": "Best Net Radio - Jamz",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5160_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "hip hop,rnb"
+    },
+    {
+      "stationuuid": "f3796d42-3b7b-4cb0-845b-512d3409a26e",
+      "name": "Best Net Radio - Spa",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5167_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "instrumental,relaxation"
+    },
+    {
+      "stationuuid": "4763c64e-a173-46a8-8a45-22b9a3a1dac6",
+      "name": "Big R Radio - 100.5 Classic Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5171_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "classic rock,rock"
+    },
+    {
+      "stationuuid": "c511262f-3557-473c-844a-a40d8990e5aa",
+      "name": "Big R Radio - 101.6 Adult Warm Hits",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5177_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "soft adult contemporary"
+    },
+    {
+      "stationuuid": "c98121a3-26d4-4644-9e13-16477556af63",
+      "name": "Big R Radio - Latin Bachata",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5227_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "bachata,latin"
+    },
+    {
+      "stationuuid": "83238df8-f3d5-4ec3-a677-ae31497864d1",
+      "name": "Big R Radio - Latin Tropical",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5233_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,tropical"
+    },
+    {
+      "stationuuid": "776f00c0-2aef-4814-8193-a279c5e725ca",
+      "name": "Big R Radio - Yacht Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5256_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "soft rock,yacht rock"
+    },
+    {
+      "stationuuid": "3649f108-6a19-42b4-ab92-311460f73234",
+      "name": "AceRadio - Classic R&B",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5109_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "motown,rnb,soul"
+    },
+    {
+      "stationuuid": "ada4e286-d645-4f67-9930-28d99d70d99e",
+      "name": "AceRadio - The Alternative Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5116_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "alternative,indie"
+    },
+    {
+      "stationuuid": "fdedd8f7-fb2d-4fdc-81bb-3814c6781319",
+      "name": "AceRadio - The Awesome 80s Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5117_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,pop"
+    },
+    {
+      "stationuuid": "49094c40-ea8f-4467-a027-177abbfde8b1",
+      "name": "AceRadio - The Super 70s Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5125_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "70s,classic hits"
+    },
+    {
+      "stationuuid": "00dc2619-fed8-4357-80d8-e04630051d8c",
+      "name": "Best Net Radio - 70s Pop",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5142_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "70s,pop"
+    },
+    {
+      "stationuuid": "f2cf2a40-7a3d-4afb-a7b8-683b8930b213",
+      "name": "Best Net Radio - Christmas Pop",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5152_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christmas,pop"
+    },
+    {
+      "stationuuid": "a899704f-0ed5-4cc1-a033-ff06bed2a009",
+      "name": "Big R Radio - Christmas Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5192_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christmas,rock"
+    },
+    {
+      "stationuuid": "acda2d8c-3091-46f3-b8f2-eade83c2fa99",
+      "name": "Big R Radio - The Halloween Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5206_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "halloween"
+    },
+    {
+      "stationuuid": "ac3d3bc4-823e-4d53-8320-60380084e273",
+      "name": "Big R Radio - Latin Classics",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5222_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,latin classics"
+    },
+    {
+      "stationuuid": "6e32cf73-e895-4604-be8c-c3475a145bd7",
+      "name": "AceRadio - The Hard Rock Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5120_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "hard rock,rock"
+    },
+    {
+      "stationuuid": "872bbf4b-28b8-4954-87c4-0adaf80785ae",
+      "name": "AceRadio - The Mix Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5122_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "adult contemporary,pop"
+    },
+    {
+      "stationuuid": "2ac8be53-0728-4281-9767-388703d5d9a3",
+      "name": "AceRadio - Today's R&B",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5128_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "rnb"
+    },
+    {
+      "stationuuid": "0fccba93-e6e4-4f17-8a78-8a663209cdde",
+      "name": "Best Net Radio - 80s Galore",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5144_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,pop"
+    },
+    {
+      "stationuuid": "6b2401f8-cfed-4641-8701-c56e8e211f0f",
+      "name": "Best Net Radio - Christmas Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5153_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christmas,rock"
+    },
+    {
+      "stationuuid": "45951917-26a0-484b-9efc-db786cd61b57",
+      "name": "Best Net Radio - Love Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5161_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "love songs,soft adult contemporary"
+    },
+    {
+      "stationuuid": "a7be629a-0797-4886-a8a9-bae7cd42d585",
+      "name": "Best Net Radio - Rock Mix",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5165_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "rock"
+    },
+    {
+      "stationuuid": "2199ad70-6153-4c7c-ad3b-b8f75a1581c4",
+      "name": "Big R Radio - 100.7 The Mix",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5173_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "adult contemporary,pop"
+    },
+    {
+      "stationuuid": "1f497fa4-27fc-46fe-bf74-1110f6350721",
+      "name": "Big R Radio - Latin Hip Hop",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5223_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "hip hop,latin"
+    },
+    {
+      "stationuuid": "82c4eb0a-0f78-42a6-8e70-08cf114c06b2",
+      "name": "Big R Radio - Latin Jazz",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5224_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "jazz,latin jazz"
+    },
+    {
+      "stationuuid": "7062bf1e-c01a-442d-98e0-73193dd427dc",
+      "name": "Big R Radio - Latin Pop",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5226_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,latin pop"
+    },
+    {
+      "stationuuid": "a5cabe73-b627-469c-a768-ce92977465da",
+      "name": "AceRadio - 90s Alternative Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5107_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "90s,alternative rock,grunge"
+    },
+    {
+      "stationuuid": "b024d4fe-e2e4-446a-9e9b-755c3f57e134",
+      "name": "AceRadio - The 90s Pop Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5108_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "90s,pop"
+    },
+    {
+      "stationuuid": "a2cb2b38-21b5-4faf-bed6-a77d56c0fdd8",
+      "name": "AceRadio - The R&B Mix Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5114_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "rnb"
+    },
+    {
+      "stationuuid": "f96ee136-10c6-4470-a716-4b09c5f25357",
+      "name": "AceRadio - The Hitz Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5121_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "pop,top 40"
+    },
+    {
+      "stationuuid": "d9811cce-2a11-47b4-90e4-edaf4e561c93",
+      "name": "AceRadio - The Super Rock Mix",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5126_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "rock"
+    },
+    {
+      "stationuuid": "ef5424d7-0680-4bc1-b338-b7334d0fbc19",
+      "name": "Best Net Radio - Christmas Country",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5151_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christmas,country"
+    },
+    {
+      "stationuuid": "82cd7b40-c6c7-4ee4-84b6-4d34f2f67e5d",
+      "name": "Best Net Radio - Poppin' Top 40",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5163_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "pop,top 40"
+    },
+    {
+      "stationuuid": "39d70fad-3f11-4d9d-8e3b-50ebc75ef647",
+      "name": "Big R Radio - Classic RnB",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5194_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "rnb,soul"
+    },
+    {
+      "stationuuid": "ce3530b5-36e9-4409-845e-ef44503e0c84",
+      "name": "Big R Radio - Latin Christian",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5221_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christian,latin"
+    },
+    {
+      "stationuuid": "c1313732-d56c-41e1-bf18-7bc9852c4494",
+      "name": "Big R Radio - Latin Reggaeton",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5228_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,reggaeton"
+    },
+    {
+      "stationuuid": "a1154ac2-e443-40c0-b286-9f053849ba3b",
+      "name": "Big R Radio - Latin Tango",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5232_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,tango"
+    },
+    {
+      "stationuuid": "9a7b5f4d-9b6a-4d90-8837-b6a2b78a8128",
+      "name": "AceRadio - Country Mix",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5111_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "country"
+    },
+    {
+      "stationuuid": "435425da-fdeb-4206-851c-b2dc5aafec31",
+      "name": "AceRadio - New Country",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5113_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "country,new country"
+    },
+    {
+      "stationuuid": "333edabf-1ff9-41bd-80da-fcfce0b2d02b",
+      "name": "AceRadio - The Classic Rock Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5118_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "classic rock,rock"
+    },
+    {
+      "stationuuid": "d2f8aac5-2e9c-4db6-a898-9dd6bac2f086",
+      "name": "AceRadio - The Smooth Jazz Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5123_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "jazz,smooth jazz"
+    },
+    {
+      "stationuuid": "5f5bc468-504f-40ff-bb5a-f6139872cf42",
+      "name": "Best Net Radio - 70s & 80s",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5141_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "70s,80s,classic hits"
+    },
+    {
+      "stationuuid": "024ca6ee-496a-4d9e-a8ff-22ed917a30cd",
+      "name": "Best Net Radio - 90s Pop Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5148_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "90s,pop rock"
+    },
+    {
+      "stationuuid": "80b0aa1c-64ae-467a-9355-08c75495da33",
+      "name": "Best Net Radio - Rock Rewind",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5166_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "classic rock,rock"
+    },
+    {
+      "stationuuid": "f6e2c8d3-14cc-486f-b193-1d67af6e3160",
+      "name": "Big R Radio - 1Faith Worship",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5179_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christian,worship"
+    },
+    {
+      "stationuuid": "efa70b01-3d39-4977-9fa8-18f2155ac80c",
+      "name": "Big R Radio - 80s Lite",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5185_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,soft rock"
+    },
+    {
+      "stationuuid": "e65fd830-db80-4997-85fa-a772607dc503",
+      "name": "Big R Radio - Latin Regional Mexican",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5229_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,regional mexicano"
+    },
+    {
+      "stationuuid": "af84ddda-14a9-46a4-91cc-94cd963126cd",
+      "name": "Big R Radio - Latin Salsa",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5231_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,salsa"
+    },
+    {
+      "stationuuid": "618864d1-dd74-4c15-9c42-d34a13e60f52",
+      "name": "AceRadio - The 80s Soft Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5115_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,adult contemporary,soft rock"
+    },
+    {
+      "stationuuid": "ad9c69a6-4e40-4259-825f-32d7efa5f60c",
+      "name": "AceRadio - The Vocal Jazz Channel",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5127_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "jazz,vocal jazz"
+    },
+    {
+      "stationuuid": "d0296e8e-a48b-42ce-a594-5551513539f5",
+      "name": "Best Net Radio - 80s Mellow",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5145_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "80s,soft rock"
+    },
+    {
+      "stationuuid": "c03d147f-8a51-4174-8039-1b05faad5da5",
+      "name": "Best Net Radio - Alternative Rock",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5149_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "alternative rock"
+    },
+    {
+      "stationuuid": "58281df6-301b-44fb-be16-2ccfeb06c81c",
+      "name": "Best Net Radio - Golden Oldies",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5159_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/a7/5c/5ea75c9d-4a4a-b564-fd9a-86315220a3e8/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "50s,60s,oldies"
+    },
+    {
+      "stationuuid": "b317a96e-7651-4d8d-a651-5891cbf90c82",
+      "name": "Big R Radio - 101.1 The Beat",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5176_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "dance,hip hop"
+    },
+    {
+      "stationuuid": "a0d7c529-ca21-4070-9ae4-166d2cb71cd8",
+      "name": "Big R Radio - Latin Merengue",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5225_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "latin,merengue"
+    },
+    {
+      "stationuuid": "8715d1a7-a512-4c4c-9ceb-17f16ed4572c",
+      "name": "Big R Radio - Explicit Top 40",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5237_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "pop,top 40"
+    },
+    {
+      "stationuuid": "ecc43cbc-5255-4715-b91c-ff353de986eb",
+      "name": "Big R Radio - Emo + Pop Punk",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5257_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/c8/e1/fdc8e137-9f94-f58a-3fff-093f4321f00f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "emo,pop punk"
+    },
+    {
+      "stationuuid": "0d1e65e0-76a7-418f-9f18-a7b2d501fdbf",
+      "name": "AceRadio - Country Gold",
+      "url_resolved": "https://bigrradio.cdnstream1.com/5110_128",
+      "favicon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/dd/ec/45ddece6-741a-f4d6-bef5-bfe4cacd9f40/RadioBrandIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "classic country,country"
+    },
+    {
+      "stationuuid": "df4d6908-de87-4fd6-a33b-e3e93e5d3511",
+      "name": "Matariki FN",
+      "url_resolved": "https://matarikifm.streamguys1.com/live",
+      "favicon": "",
+      "country": "The Cook Islands",
+      "countrycode": "CK",
+      "tags": "polynesian"
+    },
+    {
+      "stationuuid": "74edcfcc-af0f-45d8-a0e0-02346053f092",
+      "name": "Indie Pop",
+      "url_resolved": "https://indiepopradio.com.uy/stream",
+      "favicon": "https://indiepopradio.com.uy/favicon.png",
+      "country": "Uruguay",
+      "countrycode": "UY",
+      "tags": "indie pop,montevideo,música independente,pop,uruguay"
+    },
+    {
+      "stationuuid": "cf1e7a0d-797b-4c8a-9142-77b71343408e",
+      "name": "Stereo Azul 97.7FM",
+      "url_resolved": "https://stereoazul.net/stream",
+      "favicon": "",
+      "country": "Honduras",
+      "countrycode": "HN",
+      "tags": "clásicos en español e inglés"
+    },
+    {
+      "stationuuid": "4c35ec3d-33b6-49be-95df-2fe7c34aee2c",
+      "name": "Big FM Tamil 92.7",
+      "url_resolved": "http://radios.crabdance.com:8002/4",
+      "favicon": "https://www.bigfmindia.com/wp-content/themes/big-fm/assets/images/logo.png",
+      "country": "India",
+      "countrycode": "IN",
+      "tags": ""
+    },
+    {
+      "stationuuid": "4beba714-ad44-4f63-a1ca-c81fe5b4f747",
+      "name": "Revolution 93.5 MIAMI",
+      "url_resolved": "http://2radio.shoutcastservices.com/proxy/rev935/stream",
+      "favicon": "https://www.revolution935.com/wp-content/uploads/2026/05/cropped-935glow2-scaled-1-270x270.webp",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "edm"
+    },
+    {
+      "stationuuid": "c3f93701-afa9-41af-b709-2a936e5ccb54",
+      "name": "Радио стиховед",
+      "url_resolved": "http://91.188.238.54:8000/stream",
+      "favicon": "https://stihoved.ru/upload_radio/radio_logo2.png",
+      "country": "The Russian Federation",
+      "countrycode": "RU",
+      "tags": "art pop,art radio,beautiful music,pop music"
+    },
+    {
+      "stationuuid": "d721d87d-d0e9-4f19-8335-18d755704e0b",
+      "name": "The Dancehall",
+      "url_resolved": "https://streaming.live365.com/a26530",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "alternative country,country,honky tonk,red dirt country,texas country"
+    },
+    {
+      "stationuuid": "549fd5c2-8ce7-4bd9-87d3-5ccb3ff13bb0",
+      "name": "Rádio Super 90",
+      "url_resolved": "https://stm1.pousadavirtual.com.br:7060/;",
+      "favicon": "https://i.ibb.co/93nvqcMq/photo-output.png",
+      "country": "Brazil",
+      "countrycode": "BR",
+      "tags": "flash back,pop music,pop rock,sertanejo"
+    },
+    {
+      "stationuuid": "d9b9c548-e642-462a-9576-fe18cab0c392",
+      "name": "America's Greatest Hits",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "2000s,80s,90s,classic hits,classic rock,oldies & retro hits 70s 80s 90s 00s,retro hits"
+    },
+    {
+      "stationuuid": "d5c8291d-bf4a-41a9-9787-297ad14d29ee",
+      "name": "Radio Intensa",
+      "url_resolved": "https://stream-179.surfernetwork.com/oyazo5oex4ytv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJveWF6bzVvZXg0eXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJhZWljdzREelQ3eTZ2NmNGOU5Wa0hnIiwiaWF0IjoxNzk2NTIxMjA0LCJleHAiOjE3OTY1MjEyNjR9.bibMYqS6x22R8hYNowRhT3A6gb128_X_jNJSLx0j2qw",
+      "favicon": "",
+      "country": "Argentina",
+      "countrycode": "AR",
+      "tags": "actualidad,bienestar,espiritualidad,meditación,música,poesía,política,salud"
+    },
+    {
+      "stationuuid": "7a79b311-4ada-4256-b984-ca8ee5076970",
+      "name": "DIGI24 RADIO FM",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Romania",
+      "countrycode": "RO",
+      "tags": "news"
+    },
+    {
+      "stationuuid": "9b2d6644-16f5-4dcb-a8a0-e573a8a6a27a",
+      "name": "Rádio Frequência Maldita",
+      "url_resolved": "https://sv16.hdradios.net:6792/;",
+      "favicon": "",
+      "country": "Brazil",
+      "countrycode": "BR",
+      "tags": "black metal,death metal,hard rock,heavy metal,power metal,rock,thrash metal"
+    },
+    {
+      "stationuuid": "6274d351-9aad-4368-ad70-cf13d2431643",
+      "name": "Gaydio Birmingham",
+      "url_resolved": "https://listen-gaydio.sharp-stream.com/467_gaydio_birmingham_128_mp3?listenerid=20c27297c3794fb04b865a92fc45ef14&awparams=companionAds%3Atrue&aw_0_req.gdpr=true&aw_0_req.userConsentV2=CQuzncAQuzncAAKA1AENC8FsAP_AAEPAAAwINHtT_G__bWlr-bb3abtkeYxP9_hr7sQxBgbIkm4FzLvW7JwGx2EYJAyatiIKmRIAu3DBIQNlHJDURUCgKIAFryDMaE2UwTNKJ6BkiEMRIytQCExvm4tjeQCZ4uq_9kc0mB-s6dr-2dzyy6hHH3K5f-SlUJSdIYesDfv-ZhOS-9IE9-x8v4u4_EbpEm0eSVn9pEsoYTc6Yns6dBmxs-Tyff6Pn_f71fS6X_ve_n3zv8oXn7rr6-__f3-7t_-ubf-___f-__7Z_-s_37_v_ftL2_3_c9g0eACYaHRAGWRAoECgIQQIAFBWEAFAgCAABICiAgBMGBDkDABdYRIAQAoAAggBAACDAAEAAAkACEQAQAEAgBAgECgADAAACAgAYGAAMAFCIBAACA6BikBBAIFgAgRjQGCBCAAgEBLZUIJQMCAOEKRZ4ABAiJgoAAEQACoCAQDwsBCSVErEggC4gugAQAAAEowRAAQgJgCigMgWgrAg4DI0wBB8wSJIdBEATBCRgGRCaoJB4piiBBDkBsUkwA08QUAMulkhD_UCDYAuRLsOpKwEDIq6KAAA.f_gAAAAAAAAA&_=307974",
+      "favicon": "https://mmo.aiircdn.com/20/6273cec11199a.svg",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": ""
+    },
+    {
+      "stationuuid": "f6fc40cf-7759-4400-a292-45e3524f2d17",
+      "name": "All It Radio",
+      "url_resolved": "https://s3.radio.co/s94747499d/listen",
+      "favicon": "https://allitradio.com/wp-content/uploads/2026/12/all-it-radio-red-cross.webp",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "christian,christian hip hop,gospel"
+    },
+    {
+      "stationuuid": "8c72b10c-a5d2-447a-8857-34b203fc58d6",
+      "name": "Suncoast Mix",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "2000s,60s,70's,80's,90s,billboard,hot hits"
+    },
+    {
+      "stationuuid": "34d2d824-2d58-4980-8f37-1379627eae5b",
+      "name": "La Pegadera Digital",
+      "url_resolved": "https://s4.radio.co/s1d29c8a13/low",
+      "favicon": "https://dabplus.live/logo/81cd4323b9444561ae5cae04cad6463d.png",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "cuban,cubaton,latin,reparto,salsa,timba"
+    },
+    {
+      "stationuuid": "a8bc0d69-2450-42d2-ae40-9460459fdef0",
+      "name": "Go Country 105",
+      "url_resolved": "",
+      "favicon": "https://gocountry105.com/favicon.ico",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "country,kkgo,los angeles"
+    },
+    {
+      "stationuuid": "efd8723e-d022-4627-8573-ec7e4c86c4d9",
+      "name": "arex8429gen1",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "8429gate"
+    },
+    {
+      "stationuuid": "9d44f012-0204-4a25-b898-6066b7af0a5f",
+      "name": "Rádio Louvor Brasil",
+      "url_resolved": "https://stm2.radioipbr.com.br:7096/stream",
+      "favicon": "",
+      "country": "Brazil",
+      "countrycode": "BR",
+      "tags": "gospel,louvor"
+    },
+    {
+      "stationuuid": "7815dc0b-9999-47e9-a52a-4fec81458f37",
+      "name": "Meravigliosa Christmas",
+      "url_resolved": "https://sr11.inmystream.it/proxy/meravigliosa3?mp=/stream",
+      "favicon": "",
+      "country": "Italy",
+      "countrycode": "IT",
+      "tags": "christmas,festività,natale"
+    },
+    {
+      "stationuuid": "f7a9aeca-1a60-413a-8f40-ea88df3af511",
+      "name": "BRMB",
+      "url_resolved": "https://stream-15.aiir.com/owl3yhcztv7tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvd2wzeWhjenR2N3R2IiwiaG9zdCI6InN0cmVhbS0xNS5haWlyLmNvbSIsInJ0dGwiOjUsImp0aSI6IkJreGZRZlNQUkFlMHVPdVBrWWlaNGciLCJpYXQiOjE3OTY1MDgxMDEsImV4cCI6MTc5NjUwODE2MX0.DiEu7HgLHgzZtmQHocuOo4CD0qLcZp0cqbBFGTZOj6U&_=275147",
+      "favicon": "https://mmo.aiircdn.com/1111/6afe13d7e07a52e6b79.png",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countrycode": "GB",
+      "tags": ""
+    },
+    {
+      "stationuuid": "4ee67adf-b936-4800-b07a-a65048b438f3",
+      "name": "Radiovikings",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Norway",
+      "countrycode": "NO",
+      "tags": "alt mulig,blues,country music,div"
+    },
+    {
+      "stationuuid": "e46fc126-2cd3-4a55-afda-6e114e8cf6ab",
+      "name": "OWH_S35639",
+      "url_resolved": "https://cp-1.owh.radio.br/listen/owh_s35639/radio-mp3",
+      "favicon": "https://drive.google.com/file/d/1mfhBrHjKiwu6Gz_BfmWZ6d2QiiYBkyRt/view?usp=drivesdk",
+      "country": "Brazil",
+      "countrycode": "BR",
+      "tags": "popular"
+    },
+    {
+      "stationuuid": "ab2700f1-2535-4132-8da7-3b6bcf94c9d4",
+      "name": "iGroove",
+      "url_resolved": "http://ice.igroove.org:8000/stream",
+      "favicon": "",
+      "country": "The United States Of America",
+      "countrycode": "US",
+      "tags": "1980s,r&b,soul"
+    },
+    {
+      "stationuuid": "2a228ece-af0d-4887-bf78-8795e892130a",
+      "name": "arex82299f1b75res1",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "8229resultarex82299f1b75"
+    },
+    {
+      "stationuuid": "220326c2-5584-45e7-a475-36767db3cc64",
+      "name": "arex82299f1b75res4",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "8229resultarex82299f1b75"
+    },
+    {
+      "stationuuid": "a7f14ee6-3687-4563-abab-a118294d08cb",
+      "name": "arex82299f1b75res2",
+      "url_resolved": "",
+      "favicon": "",
+      "country": "Germany",
+      "countrycode": "DE",
+      "tags": "8229resultarex82299f1b75"
+    },
+    {
+      "stationuuid": "bb4f43ec-f65c-4826-a1d5-bd8dd6fb78b3",
+      "name": "Hollands Palet",
+      "url_resolved": "https://hollandspalet.live-streams.nl:18010/live",
+      "favicon": "",
+      "country": "The Netherlands",
+      "countrycode": "NL",
+      "tags": "golden oldies,nederlandstalig,top 40"
+    },
+    {
+      "stationuuid": "b28bae16-ac66-453b-9415-32f11aaa100f",
+      "name": "Radio Alpine Belgium",
+      "url_resolved": "https://mediaserv74.live-streams.nl/proxy/radioalpine/radioalpine",
+      "favicon": "",
+      "country": "Belgium",
+      "countrycode": "BE",
+      "tags": "edm,electronic,euro dance"
+    }
+  ]
+}
